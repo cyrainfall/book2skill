@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "book-to-skill": {
+      "commit": "4b9487a562bf06a7aa8e992a6d5f80690dc70281",
+      "computedHash": "cfc0777cf57ba96e20061bd6c4c8c3c2aaa6c78237b7246d2a1d41612e76a97a",
+      "skillPath": "SKILL.md",
+      "source": "virgiliojr94/book-to-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
